@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ================================================================
+         روابط المكتبات الخارجية والتنسيقات
+         ================================================================ -->
+    <!-- Bootstrap CSS Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- التنسيقات المخصصة -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <title>Where Today</title>
+</head>
+<body>
+
+    <!-- ================================================================
+         رأس الصفحة الرئيسي
+         ================================================================ -->
+    <header>
+        <div class="logo">
+            <img src="assets/img/logo.png" alt="شعار الموقع" width="50">
+            <h1> لوين اليوم؟</h1>
+        </div>
+        <h3 class="dicription">من البداية نصنع الفرق "لوين اليوم؟" وجهتك للفعاليات الاستثنائية</h3>
+        <!-- أزرار تبديل اللغة -->
+        <div class="language-switcher">
+        <button id="lang-ar" class="lang-btn active" data-lang="ar">
+            <img src="assets/img/علم سوريا.jpg" alt="علم سوريا" width="20">
+        </button>
+        <button id="lang-en" class="lang-btn" data-lang="en">
+            <img src="assets/img/علم امريكا.jpg" alt="علم أمريكا" width="20">
+        </button>
+        </div>
+    </header>
+    
+    <!-- ================================================================
+         شريط التنقل الرئيسي
+         ================================================================ -->
+<nav>
+    <a href="index.html" data-translate="navHome">الرئيسية</a>
+    <a href="events.html" data-translate="navEvents">الفعاليات</a>
+    <a href="about.html" data-translate="navAbout">عن الدليل</a>
+    <a href="contact.html" data-translate="navContact">تواصل معنا</a>
+</nav>
+
+    <!-- ================================================================
+         قسم الفعاليات البارزة (Carousel)
+         ================================================================ -->
+<section class="py-5">
+    <div class="container w-50">
+        <h2 class="section-title my-4" data-translate="featuredEvents">فعاليات بارزة هذا الأسبوع</h2>
+            
+            <!-- Carousel لعرض الفعاليات المميزة -->
+            <div id="featuredEvents" class="carousel slide" data-bs-ride="carousel">
+                <!-- مؤشرات التنقل بين الشرائح -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#featuredEvents" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#featuredEvents" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#featuredEvents" data-bs-slide-to="2"></button>
+                </div>
+                
+                <!-- محتوى الشرائح -->
+                <div class="carousel-inner rounded">
+                    <!-- الشريحة الأولى -->
+                    <div class="carousel-item active">
+                        <img src="assets/img/مشقيتا.jpg" class="d-block w-100" alt="مشقيتا">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>تخييم بجزيرة الأكواخ في اللاذقية</h5>
+                            <p>اللاذقية_مشقيتا_15_10_20025</p>
+                            <a href="events.html" class="btn" style="background:linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);color: white;" data-translate="exploreAllEvents">استكشف جميع الفعاليات</a>                        </div>
+                    </div>
+                    
+                    <!-- الشريحة الثانية -->
+                    <div class="carousel-item">
+                        <img src="assets/img/سباق.jpg" class="d-block w-100" alt="سباق">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>ركوب الدراجات الهوائية</h5>
+                            <p>دمشق_استراد المزة_20_10_2025</p>
+                            <a href="events.html" class="btn" style="background:linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);color: white;" data-translate="exploreAllEvents">استكشف جميع الفعاليات</a>                        </div>
+                    </div>
+                    
+                    <!-- الشريحة الثالثة -->
+                    <div class="carousel-item">
+                        <img src="assets/img/صنع مجسمات.jpg" class="d-block w-100" alt="صنع مجسمات من صلصال">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>صنع مجسمات من الصلصال للأطفال</h5>
+                            <p>ضمن المدارس و الحضانات في دمشق_1_11_2025</p>
+                            <a href="events.html" class="btn" style="background:linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);color: white;" data-translate="exploreAllEvents">استكشف جميع الفعاليات</a>                        </div>
+                    </div>
+                </div>
+                
+                <!-- أزرار التنقل بين الشرائح -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#featuredEvents" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#featuredEvents" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- ================================================================
+         قسم التصنيفات السريعة
+         ================================================================ -->
+    <section class="categories-section">
+        <div class="container">
+        <h2 class="section-title" data-translate="browseByCategory">تصفح حسب التصنيف</h2>
+        <p class="section-subtitle" data-translate="browseSubtitle">اختر من بين مجموعة متنوعة من الفعاليات التي تناسب اهتماماتك</p>
+
+            <!-- شبكة التصنيفات -->
+            <div class="categories">
+                <!-- تصنيف ثقافي -->
+                <button class="category">
+                    <i class="fas fa-theater-masks"></i>
+                <h3 data-translate="cultural">ثقافي</h3>
+                </button>
+                
+                <!-- تصنيف رياضي -->
+                <button class="category">
+                    <i class="fas fa-running"></i>
+                <h3 data-translate="sports">رياضي</h3>
+                </button>
+                
+                <!-- تصنيف موسيقي -->
+                <button class="category">
+                    <i class="fas fa-music"></i>
+                <h3 data-translate="music">موسيقي</h3>                   
+                </button>
+                
+                <!-- تصنيف عائلي -->
+                <button class="category">
+                    <i class="fas fa-users"></i>
+                <h3 data-translate="family">عائلي</h3>                    
+                </button>
+                
+                <!-- تصنيف تعليمي -->
+                <button class="category">
+                    <i class="fas fa-graduation-cap"></i>
+                <h3 data-translate="educational">تعليمي</h3>                    
+                </button>
+                
+                <!-- تصنيف ترفيهي -->
+                <button class="category">
+                    <i class="fas fa-laugh-beam"></i>
+                <h3 data-translate="entertainment">ترفيهي</h3>                    
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <hr>
+
+    <!-- ================================================================
+         قسم أحدث الفعاليات
+         ================================================================ -->
+    <section class="row justify-content-center">
+    <h2 class="section-title my-4" data-translate="latestEvents">أحدث الفعاليات على المنصة</h2>
+
+        <!-- ======================
+             فعالية 1: زيارة حديقة الحيوان
+             ====================== -->
+        <div class="event col-md-3 m-3" data-event-id="1" data-category="cultural" data-date="2023-11-15" data-location="دمشق">
+            <div class="event-image">
+                <img src="assets/img/حديقة حيوان.jpg" alt="حديقة الحيوان">
+                <span class="event-category" data-translate="family">عائلي</span>
+            </div>
+            <div class="event-content">
+                <h3>زيارة حديقة الحيوان</h3>
+                <div class="event-meta">
+                    <span class="event-date">
+                        <i class="far fa-calendar"></i>
+                        من 11 إلى 19 تشرين الأول
+                    </span>
+                    <span class="event-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        دمشق_العدوى_حديقة الحيوان
+                    </span>
+                </div>
+                <p class="event-description">اكتشاف عالم الحيوان والتفاعل مع الحيوانات الأليفة وإطعامهم وألتقاط الصور</p>
+            <a href="events.html">
+                <button class="details-link">
+                    <span data-translate="moreEvents">للمزيد من الفعاليات</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+            </a>
+            </div>
+        </div>
+
+        <!-- ======================
+             فعالية 2: مهرجان السينما الشبابية
+             ====================== -->
+        <div class="event col-md-3 m-3" data-event-id="1" data-category="cultural" data-date="2023-11-15" data-location="دمشق">
+            <div class="event-image">
+                <img src="assets/img/مهرجان السينما الشبابية.jpg" alt="مهرجان السينما الشبابية">
+                <span class="event-category" data-translate="cultural">ثقافي</span>
+            </div>
+            <div class="event-content">
+                <h3>مهرجان السينما الشبابية</h3>
+                <div class="event-meta">
+                    <span class="event-date">
+                        <i class="far fa-calendar"></i>
+                        من 10 إلى 30 كانون الأول
+                    </span>
+                    <span class="event-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        دمشق_شارع الصالحية_مسرح الحمراء
+                    </span>
+                </div>
+                <p class="event-description">عرض أفلام قصيرة ومسرحيات متنوعة لمخرجين سوريين شباب</p>
+            <a href="events.html">
+                <button class="details-link">
+                    <span data-translate="moreEvents">للمزيد من الفعاليات</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+            </a>
+            </div>
+        </div>
+
+        <!-- ======================
+             فعالية 3: الغناء مع كبار السن
+             ====================== -->
+        <div class="event col-md-3 m-3" data-event-id="1" data-category="cultural" data-date="2023-11-15" data-location="دمشق">
+            <div class="event-image">
+                <img src="assets/img/غناء مع كبار السن.jpg" alt="الغناء مع كبار السن">
+                <span class="event-category" data-translate="music">موسيقي</span>
+            </div>
+            <div class="event-content">
+                <h3>الغناء مع كبار السن</h3>
+                <div class="event-meta">
+                    <span class="event-date">
+                        <i class="far fa-calendar"></i>
+                        12-12-2025
+                    </span>
+                    <span class="event-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        دمشق_صحنايا_دار الحنان للمسنين
+                    </span>
+                </div>
+                <p class="event-description">فعالية إنسانية لتذكير كبار السن بأيام الشباب واللحظات الممتعة من خلال الأغاني القديمة</p>
+            <a href="events.html">
+                <button class="details-link">
+                    <span data-translate="moreEvents">للمزيد من الفعاليات</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+            </a>            
+        </div>
+        </div>
+    </section>
+           
+    <hr>
+
+    <!-- ================================================================
+         قسم معلومات الفريق والمشرف
+         ================================================================ -->
+    <section class="container">
+        <div class="row justify-content-center align-items-center">
+            <!-- بطاقة المشرف -->
+            <div class="team col-md-3">
+                <div class="card" style="width: 30rem;height: 85px;">
+                <div class="card-header" data-translate="supervisedBy">إشراف الدكتور:</div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">باسل الخطيب</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- بطاقة الطلاب -->
+            <div class="team col-md-4">
+                <div class="card" style="width: 30rem;">
+                <div class="card-header" data-translate="preparedBy">إعداد الطلاب:</div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">Class 6</li>
+                        <li class="list-group-item"> esraa_306736</li>
+                        <li class="list-group-item"> alaa_310177</li>
+                        <li class="list-group-item"> abdallah_almalk_167715</li>
+                        <li class="list-group-item"> gada_293307</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+     
+    <button class="scroll-to-top" id="scrollToTopBtn">
+    ↑
+    </button>
+    
+
+    <!-- ================================================================
+         تذييل الصفحة
+         ================================================================ -->
+    <footer>
+          <p data-translate="rights">© 2025 جميع الحقوق محفوظة</p>
+    <p data-translate="contactInfo">للتواصل: wheretoday@gmial.com || 0978564244</p>
+    <div class="mb-4">
+        <p data-translate="followUs">يمكنك متابعتنا على:</p>   
+            <!-- روابط وسائل التواصل الاجتماعي -->
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+
+    <!-- ================================================================
+         ملف JavaScript الرئيسي
+         ================================================================ -->
+    <script src="assets/main.js"></script>
+</body>
+</html>

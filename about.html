@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ================================================================
+         روابط المكتبات الخارجية والتنسيقات
+         ================================================================ -->
+    <!-- Bootstrap CSS Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- التنسيقات المخصصة -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <title>Where Today</title>
+</head>
+<body>
+
+    <!-- ================================================================
+         رأس الصفحة الرئيسي
+         ================================================================ -->
+    <header>
+        <div class="logo">
+            <img src="assets/img/logo.png" alt="شعار الموقع" width="50">
+            <h1> لوين اليوم؟</h1>
+        </div>
+        <h3 class="dicription">من البداية نصنع الفرق "لوين اليوم؟" وجهتك للفعاليات الاستثنائية</h3>
+        <!-- أزرار تبديل اللغة -->
+        <div class="language-switcher">
+        <button id="lang-ar" class="lang-btn active" data-lang="ar">
+            <img src="assets/img/علم سوريا.jpg" alt="علم سوريا" width="20">
+        </button>
+        <button id="lang-en" class="lang-btn" data-lang="en">
+            <img src="assets/img/علم امريكا.jpg" alt="علم أمريكا" width="20">
+        </button>
+        </div>
+    </header>
+    <!-- ================================================================
+         شريط التنقل الرئيسي
+         ================================================================ -->
+<nav>
+    <a href="index.html" data-translate="navHome">الرئيسية</a>
+    <a href="events.html" data-translate="navEvents">الفعاليات</a>
+    <a href="about.html" data-translate="navAbout">عن الدليل</a>
+    <a href="contact.html" data-translate="navContact">تواصل معنا</a>
+</nav>
+
+    <!-- ================== قسم النبذة والتعريف عن الدليل ============================== -->
+    <section class="about-hero">
+        <div class="container">
+        <h1 data-translate="aboutTitle">عن دليل الفعاليات "لوين اليوم؟"</h1>
+            <div class="about-content">
+                <!-- شبكة الرؤية والرسالة والأهداف -->
+                <div class="vision-mission">
+                    <!-- الرؤية -->
+                    <div class="vision">
+                    <h2><i class="fas fa-eye"></i> <span data-translate="vision">رؤيتنا</span></h2>
+                    <p data-translate="visionText">أن نكون المنصة الرائدة في توثيق ونشر الفعاليات بمختلف التصنيفات...</p>
+                    </div>
+                    <!-- الرسالة -->
+                    <div class="mission">
+                    <h2><i class="fas fa-bullseye"></i> <span data-translate="mission">رسالتنا</span></h2>
+                    <p data-translate="missionText">تمكين المجتمع من الوصول إلى الفعاليات المتنوعة بسهولة ويسر...</p>
+                    </div>
+                    <!-- الهدف -->
+                    <div class="goal">
+                    <h2><i class="fas fa-flag"></i> <span data-translate="goal">هدفنا</span></h2>
+                    <p data-translate="goalText">توفير دليل شامل ومحدث للفعاليات يلبي احتياجات جميع فئات المجتمع، ويساهم في إثراء الحياة الثقافية والاجتماعية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <button class="scroll-to-top" id="scrollToTopBtn">
+    ↑
+    </button>
+
+    <!-- ================================================================
+         قسم فريق العمل
+         ================================================================ -->
+    <section class="team-section">
+        <div class="container">
+<h2 class="section-title" data-translate="team">فريق العمل</h2>
+        <p class="section-subtitle" data-translate="teamSubtitle">الطاقم الذي يعمل بجد لجعل دليل الفعاليات الأفضل في سوريا</p>
+            
+            <!-- شبكة أعضاء الفريق -->
+            <div class="team-grid">
+                <!-- عضو الفريق 1: مطورة الويب -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="assets/img/اسراء.jpg" alt="إسراء المفتي">
+                    </div>
+                    <h3>إسراء المفتي</h3>
+                    <span class="member-role">مطورة الويب</span>
+                    <p>تتولى تطوير وتحسين واجهة المنصة وتجربة المستخدم لضمان سلاسة التصفح والأداء المتميز.</p>
+                </div>
+
+                <!-- عضو الفريق 2: مديرة المنصة -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="assets/img/آلاء.jpg" alt="آلاء المصري">
+                    </div>
+                    <h3>آلاء المصري</h3>
+                    <span class="member-role">مديرة المنصة</span>
+                    <p>تشرف على إدارة المنصة والتطوير الاستراتيجي، وتحرص على تقديم أفضل تجربة للمستخدمين.</p>
+                </div>
+
+                <!-- عضو الفريق 3: منسق الفعاليات -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="assets/img/عبد الله.jpg" alt="عبدالله الملك">
+                    </div>
+                    <h3>عبدالله الملك</h3>
+                    <span class="member-role">منسق الفعاليات</span>
+                    <p>يقوم بتنسيق وإدارة الفعاليات المنشورة على المنصة والتحقق من جودة المحتوى المعروض.</p>
+                </div>
+                
+                <!-- عضو الفريق 4: مسؤولة التواصل -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="assets/img/غادة.jpg" alt="غادة مراد">
+                    </div>
+                    <h3>غادة مراد</h3>
+                    <span class="member-role">مسؤولة التواصل</span>
+                    <p>تتولى التواصل مع المنظمين والمستخدمين والرد على استفساراتهم واقتراحاتهم لتحسين الخدمة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- ================================================================
+         قسم الشركاء
+         ================================================================ -->
+    <section class="partners-section">
+        <div class="container">
+        <h2 class="section-title" data-translate="partners">شركاؤنا</h2>
+        <p class="section-subtitle" data-translate="partnersSubtitle">نعمل مع مؤسسات رائدة لضمان تقديم أفضل المحتوى والخدمات</p>
+            
+            <!-- شبكة شعارات الشركاء -->
+            <div class="partners-grid">
+                <!-- الشريك 1: وزارة الثقافة -->
+                <div class="partner-logo">
+                    <img src="assets/img/وزارة الثقافة.jpg" alt="وزارة الثقافة">
+                    <h4>وزارة الثقافة</h4>
+                </div>
+                
+                <!-- الشريك 2: إذاعة شام FM -->
+                <div class="partner-logo">
+                    <img src="assets/img/شام FM.jpg" alt="إذاعة شام FM">
+                    <h4>إذاعة شام FM</h4>
+                </div>
+                
+                <!-- الشريك 3: مركز الإبداع -->
+                <div class="partner-logo">
+                    <img src="assets/img/مركز الابداع.jpg" alt="مركز الإبداع">
+                    <h4>مركز الإبداع</h4>
+                </div>
+                
+                <!-- الشريك 4: مؤسسة روافد -->
+                <div class="partner-logo">
+                    <img src="assets/img/مؤسسة روافد.jpg" alt="مؤسسة روافد للتنمية المجتمعية">
+                    <h4>مؤسسة روافد للتنمية المجتمعية</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         قسم سياسات النشر
+         ================================================================ -->
+    <section class="policies-section">
+        <div class="container">
+        <h2 class="section-title" data-translate="policies">سياسات تقديم الفعاليات</h2>
+        <p class="section-subtitle" data-translate="policiesSubtitle">معايير وشروط نشر الفعاليات على منصتنا</p>
+            
+            <!-- محتوى السياسات -->
+            <div class="policies-content">
+                <!-- السياسة 1: شروط تقديم الفعالية -->
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                <h3 data-translate="eventConditions">شروط تقديم الفعالية</h3>
+                <ul>
+                    <li data-translate="condition1">يجب أن تكون الفعالية حقيقية وليست احتيالية</li>
+                    <li data-translate="condition2">يجب أن تحتوي على معلومات كاملة (التاريخ، المكان، التفاصيل)</li>
+                    <li data-translate="condition3">يجب أن تكون مناسبة للعرض العام ومتوافقة مع القيم المجتمعية</li>
+                    <li data-translate="condition4">يجب أن تكون ذات قيمة للمجتمع أو فئة مستهدفة معينة</li>
+                </ul>
+                </div>
+                
+                <!-- السياسة 2: معايير النشر -->
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                <h3 data-translate="publishingCriteria">معايير النشر</h3>
+                <ul>
+                    <li data-translate="criteria1">يتم مراجعة كل فعالية قبل نشرها</li>
+                    <li data-translate="criteria2">يجب أن تكون الصور ذات جودة مناسبة وحقوق استخدام مسموحة</li>
+                    <li data-translate="criteria3">يجب أن يكون الوصف واضحاً وشاملاً للجمهور المستهدف</li>
+                    <li data-translate="criteria4">يجب تحديد الفئة والتصنيف بدقة</li>
+                </ul>
+                </div>
+                
+                <!-- السياسة 3: مدة المراجعة والنشر -->
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                <h3 data-translate="reviewTime">مدة المراجعة والنشر</h3>
+                <ul>
+                    <li data-translate="review1">يتم الرد على طلبات النشر خلال 48 ساعة كحد أقصى</li>
+                    <li data-translate="review2">في حال الموافقة، يتم النشر فوراً أو حسب توقيت الفعالية</li>
+                    <li data-translate="review3">يمكن تعديل الفعالية بعد النشر في حال وجود أخطاء أو تحديثات</li>
+                    <li data-translate="review4">يحق للإدارة إزالة أي فعالية في حال مخالفتها للشروط</li>
+                </ul>
+                </div>
+            </div>
+            
+            <!-- قسم الدعوة للإجراء (Call to Action) -->
+            <div class="cta-section">
+            <h3 data-translate="publishEventQuestion">هل ترغب في نشر فعاليتك على منصتنا؟</h3>
+            <p data-translate="publishEventText">انضم إلى المئات من الذين يعرضون فعالياتهم لملايين الزوار</p>
+            <a href="" class="cta-button">
+                <span data-translate="submitEvent">تقديم فعالية</span>
+                <i class="fas fa-arrow-left"></i>
+            </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         تذييل الصفحة
+         ================================================================ -->
+    <footer>
+    <p data-translate="rights">© 2025 جميع الحقوق محفوظة</p>
+    <p data-translate="contactInfo">للتواصل: wheretoday@gmial.com || 0978564244</p>
+    <div class="mb-4">
+        <p data-translate="followUs">يمكنك متابعتنا على:</p>   
+            <!-- روابط وسائل التواصل الاجتماعي -->
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+
+    <!-- ================================================================
+         ملف JavaScript الرئيسي
+         ================================================================ -->
+    <script src="assets/main.js"></script>
+</body>
+</html>

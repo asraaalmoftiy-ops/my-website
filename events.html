@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- ================================================================
+         إعدادات رأس الصفحة الأساسية
+         ================================================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ================================================================
+         روابط المكتبات الخارجية والتنسيقات
+         ================================================================ -->
+    <!-- Bootstrap CSS Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- التنسيقات المخصصة -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <title>الفعاليات</title>
+</head>
+<body>
+
+    <!-- ================================================================
+         رأس الصفحة الرئيسي
+         ================================================================ -->
+    <header>
+        <div class="logo">
+            <img src="assets/img/logo.png" alt="شعار الموقع" width="50">
+            <h1> لوين اليوم؟</h1>
+        </div>
+        <h3 class="dicription">من البداية نصنع الفرق "لوين اليوم؟" وجهتك للفعاليات الاستثنائية</h3>
+        <!-- أزرار تبديل اللغة -->
+        <div class="language-switcher">
+        <button id="lang-ar" class="lang-btn active" data-lang="ar">
+            <img src="assets/img/علم سوريا.jpg" alt="علم سوريا" width="20">
+        </button>
+        <button id="lang-en" class="lang-btn" data-lang="en">
+            <img src="assets/img/علم امريكا.jpg" alt="علم أمريكا" width="20">
+        </button>
+        </div>
+    </header>
+    
+    <!-- ================================================================
+         شريط التنقل الرئيسي
+         ================================================================ -->
+<nav>
+    <a href="index.html" data-translate="navHome">الرئيسية</a>
+    <a href="events.html" data-translate="navEvents">الفعاليات</a>
+    <a href="about.html" data-translate="navAbout">عن الدليل</a>
+    <a href="contact.html" data-translate="navContact">تواصل معنا</a>
+</nav>
+
+    <!-- ================================================================
+         المحتوى الرئيسي للصفحة
+         ================================================================ -->
+    <main class="container">
+        
+        <!-- ================================================================
+             قسم نظام التصفية والبحث
+             ================================================================ -->
+        <section class="filters">
+            <!-- مربع البحث -->
+            <div class="search-box">
+                 <label for="search" data-translate="searchEvents">بحث في الفعاليات</label>
+            <div class="search-input">
+                <input type="text" id="search" data-translate="searchPlaceholder" placeholder="ابحث باسم الفعالية أو الوصف...">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+            
+            <!-- فلترة حسب التاريخ -->
+        <div class="filter-group">
+            <label for="date" data-translate="date">التاريخ</label>
+            <select id="date">
+                <option value="all" data-translate="allDates">جميع التواريخ</option>
+                <option value="today" data-translate="today">اليوم</option>
+                <option value="week" data-translate="thisWeek">هذا الأسبوع</option>
+                <option value="month" data-translate="thisMonth">هذا الشهر</option>
+            </select>
+        </div>
+            
+            <!-- فلترة حسب التصنيف -->
+        <div class="filter-group">
+            <label for="category" data-translate="category">التصنيف</label>
+            <select id="category">
+                <option value="all" data-translate="allCategories">جميع التصنيفات</option>
+                <option value="cultural" data-translate="cultural">ثقافي</option>
+                <option value="educational" data-translate="educational">تعليمي</option>
+                <option value="sports" data-translate="sports">رياضي</option>
+                <option value="entertainment" data-translate="entertainment">ترفيهي</option>
+            </select>
+        </div>
+            
+            <!-- فلترة حسب الموقع -->
+        <div class="filter-group">
+            <label for="location" data-translate="location">الموقع</label>
+            <select id="location">
+                <option value="all" data-translate="allLocations">جميع المواقع</option>
+                <option value="damascus" data-translate="damascus">دمشق</option>
+                <option value="latakia" data-translate="latakia">اللاذقية</option>
+                <option value="aleppo" data-translate="aleppo">حلب</option>
+                <option value="online" data-translate="online">أونلاين</option>
+            </select>
+        </div>
+        </section>
+    
+        <!-- ================================================================
+             قسم عرض الفعاليات
+             ================================================================ -->
+        <section class="events-grid">
+            
+            <!-- ======================
+                 فعالية 1: معرض دمشق الدولي للكتاب
+                 ====================== -->
+            <div class="event" data-category="cultural" data-date="2025-11-1" data-location="damascus">
+                <div class="event-image">
+                    <img src="assets/img/معرض دمشق للكتاب.webp" alt="معرض دمشق الدولي للكتاب">
+                    <span class="event-category" data-translate="cultural">ثقافي</span>
+                </div>
+                <div class="event-content">
+                    <h3>معرض دمشق الدولي للكتاب</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-1
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            مدينة المعارض الدولية_دمشق
+                        </span>
+                    </div>
+                    <p class="event-description">تجمع سنوي للناشرين والكتّاب والمثقفين ,يضم آلاف العناوين من مختلف الدول العربية والأجنبية</p>
+                <button class="details-link" data-event-id="1">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 2: أيام الشام التراثية
+                 ====================== -->
+            <div class="event" data-category="cultural" data-date="2025-11-9" data-location="damascus">
+                <div class="event-image">
+                    <img src="assets/img/أيام الشام.webp" alt="أيام الشام التراثية">
+                    <span class="event-category" data-translate="cultural">ثقافي</span>
+                </div>
+                <div class="event-content">
+                    <h3>أيام الشام التراثية</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-19
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            منطقة باب توما _دمشق القديمة
+                        </span>
+                    </div>
+                    <p class="event-description">احتفاء بالتراث الدمشقي عبر ورش عمل للحرف اليدوية وعروض للأزياء التقليدية والمأكولات الشعبية</p>
+                <button class="details-link" data-event-id="2">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 3: ماراثون حلب للسلام
+                 ====================== -->
+            <div class="event" data-category="sports" data-date="2025-11-11" data-location="aleppo">
+                <div class="event-image">
+                    <img src="assets/img/ماراثون.png" alt="ماراثون حلب للسلام">
+                    <span class="event-category" data-translate="sports">رياضي</span>
+                </div>
+                <div class="event-content">
+                    <h3>ماراثون حلب للسلام</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-17
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            انطلاقاً من جامعة حلب نحو شوارع حلب الرئيسية
+                        </span>
+                    </div>
+                    <p class="event-description">سباق على الأقدام يجمع المحترفين و الهواة من جميع الأعمار لتعزيز قيم الصحة والسلام من خلال الرياضة</p>
+                <button class="details-link" data-event-id="3">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 4: مهرجان الوادي للتزلج
+                 ====================== -->
+            <div class="event" data-category="entertainment" data-date="2025-10-30" data-location="latakia">
+                <div class="event-image">
+                    <img src="assets/img/مهرجان التزلج.webp" alt="مهرجان الوادي للتزلج">
+                    <span class="event-category" data-translate="entertainment">ترفيهي</span>
+                </div>
+                <div class="event-content">
+                    <h3>مهرجان الوادي للتزلج</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-10-30
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            منتجع وادي التزلج _اللاذقية
+                        </span>
+                    </div>
+                    <p class="event-description">
+                        استمتع برياضة التزلج في أجمل مناطق سورية
+                    </p>
+                    <br/>
+                <button class="details-link" data-event-id="4">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 5: دورة الأبطال لكرة القدم
+                 ====================== -->
+            <div class="event" data-category="sports" data-date="2025-11-30" data-location="damascus">
+                <div class="event-image">
+                    <img src="assets/img/كرة القدم.webp" alt="دورة الأبطال لكرة القدم">
+                    <span class="event-category" data-translate="sports">رياضي</span>
+                </div>
+                <div class="event-content">
+                    <h3>دورة الأبطال لكرة القدم</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-30
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            ملعب العباسيين الدولي_دمشق
+                        </span>
+                    </div>
+                    <p class="event-description">
+                        بطولة كروية حامية الوطيس تجمع أفضل الأندية والفرق المحلية للتنافس على لقب "بطل الأبطال"
+                    </p>
+                <button class="details-link" data-event-id="5">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 6: هاكاثون دمشق للتكنولوجيا
+                 ====================== -->
+            <div class="event" data-category="educational" data-date="2025-11-4" data-location="damascus">
+                <div class="event-image">
+                    <img src="assets/img/هاكاثون دمشق.webp" alt="هاكاثون دمشق للتكنولوجيا">
+                    <span class="event-category" data-translate="educational">تعليمي</span>
+                </div>
+                <div class="event-content">
+                    <h3>هاكاثون دمشق للتكنولوجيا</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-4
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            كلية المعلوماتية-دمشق
+                        </span>
+                    </div>
+                    <p class="event-description">
+                        مسابقة برمجة لتطوير حلول تقنية تخدم القطاعات الحيوية في سورية
+                    </p>
+                    <br/>
+                <button class="details-link" data-event-id="6">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 7: معرض أزهار اللاذقية الربيعي
+                 ====================== -->
+            <div class="event" data-category="entertainment" data-date="2025-11-25" data-location="latakia">
+                <div class="event-image">
+                    <img src="assets/img/أزهار اللاذقية.webp" alt="معرض أزهار اللاذقية الربيعي">
+                    <span class="event-category" data-translate="entertainment">ترفيهي</span>
+                </div>
+                <div class="event-content">
+                    <h3>معرض أزهار اللاذقية الربيعي</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-25
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            كورنيش اللاذقية _اللاذقية
+                        </span>
+                    </div>
+                    <p class="event-description">
+                        احتفالية سنوية بجمال الطبيعة وتفتح الأزهار على الساحل السوري
+                    </p>
+                    <br/>
+                <button class="details-link" data-event-id="7">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                 فعالية 8: دورة أساسيات تصميم الجرافيك
+                 ====================== -->
+            <div class="event" data-category="educational" data-date="2025-12-2" data-location="online">
+                <div class="event-image">
+                    <img src="assets/img/canva.webp" alt="دورة أساسيات تصميم الجرافيك">
+                    <span class="event-category" data-translate="educational">تعليمي</span>
+                </div>
+                <div class="event-content">
+                    <h3>دورة أساسيات تصميم الجرافيك</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-12-2
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i> اونلاين  </span>
+                    </div>
+                    <p class="event-description">
+                        دورة عملية موجهة للمبتدئين لتعلم تصميم محتوى بصري احترافي باستخدام منصة Canva
+                    </p>
+                <button class="details-link" data-event-id="8">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                  فعالية 9: تخييم بجزيرة الأكواخ 
+                 ====================== -->
+
+            <div class="event" data-category="entertainment" data-date="2025-11-22" data-location="lattakia">
+                <div class="event-image">
+                    <img src="assets/img/مشقيتا.jpg" alt="تخييم بجزيرة الأكواخ">
+                    <span class="event-category" data-translate="entertainment">ترفيهي</span>
+                </div>
+                <div class="event-content">
+                    <h3>تخييم بجزيرة الأكواخ</h3>
+                    <div class="event-meta">
+                    <span class="event-date">
+                    <i class="far fa-calendar"></i>  2025-11-22 </span>
+                    <span class="event-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    جزيرة الأكواخ - مشقيتا - اللاذقية
+                    </span>
+                    </div>
+                <p class="event-description">
+                    رحلة تخييم استثنائية في واحدة من أجمل الجزر الساحلية السورية، حيث تلتقي جماليات الطبيعة الساحرة مع متعة المغامرة
+                </p>
+                <button class="details-link" data-event-id="9">
+                    <span data-translate="details">التفاصيل</span>
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                  فعالية 10: ركوب الدراجات الهوائية 
+                 ====================== -->
+
+             <div class="event" data-category="sports" data-date="2025-10-20" data-location="damascus">
+                <div class="event-image">
+                    <img src="assets/img/سباق.jpg" alt="ركوب الدراجات الهوائية">
+                    <span class="event-category" data-translate="sports">رياضي</span>
+                </div>
+                <div class="event-content">
+                    <h3>ركوب الدراجات الهوائية</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-10-20
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            استراد المزة - دمشق
+                        </span>
+                    </div>
+                    <p class="event-description">
+                        فعالية ركوب الدراجات الهوائية في هواء دمشق المنعش، تجمع بين المتعة الرياضية والاستكشاف الحضري
+                    </p>
+                    <button class="details-link" data-event-id="10">
+                        <span data-translate="details">التفاصيل</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ======================
+                  فعالية 10: ركوب الدراجات الهوائية 
+                 ====================== -->
+
+            <div class="event" data-category="educational" data-date="2025-11-1" data-location="damascus">
+                <div class="event-image">
+                    <img src="assets/img/صنع مجسمات.jpg" alt="صنع مجسمات من الصلصال للأطفال">
+                    <span class="event-category" data-translate="educational">تعليمي</span>
+                </div>
+                <div class="event-content">
+                    <h3>صنع مجسمات من الصلصال للأطفال</h3>
+                    <div class="event-meta">
+                        <span class="event-date">
+                            <i class="far fa-calendar"></i>
+                            2025-11-1
+                        </span>
+                        <span class="event-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            المدارس والحضانات - دمشق
+                        </span>
+                    </div>
+                    <p class="event-description">
+                        ورشة إبداعية ممتعة لتعليم الأطفال صنع مجسمات فنية من الصلصال، تنمي الخيال والمهارات الحركية
+                    </p>
+                    <button class="details-link" data-event-id="11">
+                        <span data-translate="details">التفاصيل</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <button class="scroll-to-top" id="scrollToTopBtn">
+    ↑
+    </button>
+
+    <!-- ================================================================
+         تذييل الصفحة
+         ================================================================ -->
+    <footer>
+          <p data-translate="rights">© 2025 جميع الحقوق محفوظة</p>
+    <p data-translate="contactInfo">للتواصل: wheretoday@gmial.com || 0978564244</p>
+    <div class="mb-4">
+        <p data-translate="followUs">يمكنك متابعتنا على:</p>   
+            <!-- روابط وسائل التواصل الاجتماعي -->
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+    <!-- ================================================================
+         ملف JavaScript الرئيسي
+         ================================================================ -->
+    <script src="assets/main.js"></script>
+
+</body>
+</html>
